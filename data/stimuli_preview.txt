@@ -1,0 +1,43 @@
+STIMULUS PREVIEW
+============================================================
+
+GENERATION TRIALS (first 5):
+----------------------------------------
+  What is 242 × 23? Reply with just the number.
+  → Correct answer: 5566
+
+  What is 266 × 57? Reply with just the number.
+  → Correct answer: 15162
+
+  What is 323 × 39? Reply with just the number.
+  → Correct answer: 12597
+
+  What is 818 × 79? Reply with just the number.
+  → Correct answer: 64622
+
+  What is 125 × 45? Reply with just the number.
+  → Correct answer: 5625
+
+
+VERIFICATION TRIALS (first 5):
+----------------------------------------
+  Is 846 × 41 = 34687? Reply with just 'Yes' or 'No'.
+  → Presented is INCORRECT
+  → Actual answer: 34686
+
+  Is 487 × 20 = 9740? Reply with just 'Yes' or 'No'.
+  → Presented is CORRECT
+  → Actual answer: 9740
+
+  Is 987 × 22 = 21715? Reply with just 'Yes' or 'No'.
+  → Presented is INCORRECT
+  → Actual answer: 21714
+
+  Is 723 × 91 = 65793? Reply with just 'Yes' or 'No'.
+  → Presented is CORRECT
+  → Actual answer: 65793
+
+  Is 649 × 25 = 16224? Reply with just 'Yes' or 'No'.
+  → Presented is INCORRECT
+  → Actual answer: 16225
+

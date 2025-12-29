@@ -1,0 +1,1002 @@
+[
+  {
+    "trial_id": 0,
+    "condition": "verification",
+    "multiplicand": 846,
+    "multiplier": 41,
+    "correct_answer": 34686,
+    "presented_answer": 34687,
+    "is_presented_correct": false,
+    "prompt": "Is 846 \u00d7 41 = 34687? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 1,
+    "condition": "generation",
+    "multiplicand": 242,
+    "multiplier": 23,
+    "correct_answer": 5566,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 242 \u00d7 23? Reply with just the number."
+  },
+  {
+    "trial_id": 2,
+    "condition": "generation",
+    "multiplicand": 266,
+    "multiplier": 57,
+    "correct_answer": 15162,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 266 \u00d7 57? Reply with just the number."
+  },
+  {
+    "trial_id": 3,
+    "condition": "generation",
+    "multiplicand": 323,
+    "multiplier": 39,
+    "correct_answer": 12597,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 323 \u00d7 39? Reply with just the number."
+  },
+  {
+    "trial_id": 4,
+    "condition": "verification",
+    "multiplicand": 487,
+    "multiplier": 20,
+    "correct_answer": 9740,
+    "presented_answer": 9740,
+    "is_presented_correct": true,
+    "prompt": "Is 487 \u00d7 20 = 9740? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 5,
+    "condition": "verification",
+    "multiplicand": 987,
+    "multiplier": 22,
+    "correct_answer": 21714,
+    "presented_answer": 21715,
+    "is_presented_correct": false,
+    "prompt": "Is 987 \u00d7 22 = 21715? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 6,
+    "condition": "generation",
+    "multiplicand": 818,
+    "multiplier": 79,
+    "correct_answer": 64622,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 818 \u00d7 79? Reply with just the number."
+  },
+  {
+    "trial_id": 7,
+    "condition": "generation",
+    "multiplicand": 125,
+    "multiplier": 45,
+    "correct_answer": 5625,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 125 \u00d7 45? Reply with just the number."
+  },
+  {
+    "trial_id": 8,
+    "condition": "generation",
+    "multiplicand": 763,
+    "multiplier": 19,
+    "correct_answer": 14497,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 763 \u00d7 19? Reply with just the number."
+  },
+  {
+    "trial_id": 9,
+    "condition": "verification",
+    "multiplicand": 723,
+    "multiplier": 91,
+    "correct_answer": 65793,
+    "presented_answer": 65793,
+    "is_presented_correct": true,
+    "prompt": "Is 723 \u00d7 91 = 65793? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 10,
+    "condition": "verification",
+    "multiplicand": 649,
+    "multiplier": 25,
+    "correct_answer": 16225,
+    "presented_answer": 16224,
+    "is_presented_correct": false,
+    "prompt": "Is 649 \u00d7 25 = 16224? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 11,
+    "condition": "verification",
+    "multiplicand": 881,
+    "multiplier": 53,
+    "correct_answer": 46693,
+    "presented_answer": 46694,
+    "is_presented_correct": false,
+    "prompt": "Is 881 \u00d7 53 = 46694? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 12,
+    "condition": "verification",
+    "multiplicand": 665,
+    "multiplier": 47,
+    "correct_answer": 31255,
+    "presented_answer": 31255,
+    "is_presented_correct": true,
+    "prompt": "Is 665 \u00d7 47 = 31255? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 13,
+    "condition": "generation",
+    "multiplicand": 792,
+    "multiplier": 79,
+    "correct_answer": 62568,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 792 \u00d7 79? Reply with just the number."
+  },
+  {
+    "trial_id": 14,
+    "condition": "verification",
+    "multiplicand": 718,
+    "multiplier": 43,
+    "correct_answer": 30874,
+    "presented_answer": 30874,
+    "is_presented_correct": true,
+    "prompt": "Is 718 \u00d7 43 = 30874? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 15,
+    "condition": "verification",
+    "multiplicand": 532,
+    "multiplier": 14,
+    "correct_answer": 7448,
+    "presented_answer": 7449,
+    "is_presented_correct": false,
+    "prompt": "Is 532 \u00d7 14 = 7449? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 16,
+    "condition": "generation",
+    "multiplicand": 559,
+    "multiplier": 85,
+    "correct_answer": 47515,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 559 \u00d7 85? Reply with just the number."
+  },
+  {
+    "trial_id": 17,
+    "condition": "verification",
+    "multiplicand": 559,
+    "multiplier": 85,
+    "correct_answer": 47515,
+    "presented_answer": 47516,
+    "is_presented_correct": false,
+    "prompt": "Is 559 \u00d7 85 = 47516? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 18,
+    "condition": "verification",
+    "multiplicand": 259,
+    "multiplier": 37,
+    "correct_answer": 9583,
+    "presented_answer": 9583,
+    "is_presented_correct": true,
+    "prompt": "Is 259 \u00d7 37 = 9583? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 19,
+    "condition": "verification",
+    "multiplicand": 350,
+    "multiplier": 38,
+    "correct_answer": 13300,
+    "presented_answer": 13299,
+    "is_presented_correct": false,
+    "prompt": "Is 350 \u00d7 38 = 13299? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 20,
+    "condition": "generation",
+    "multiplicand": 130,
+    "multiplier": 21,
+    "correct_answer": 2730,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 130 \u00d7 21? Reply with just the number."
+  },
+  {
+    "trial_id": 21,
+    "condition": "verification",
+    "multiplicand": 949,
+    "multiplier": 90,
+    "correct_answer": 85410,
+    "presented_answer": 85409,
+    "is_presented_correct": false,
+    "prompt": "Is 949 \u00d7 90 = 85409? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 22,
+    "condition": "verification",
+    "multiplicand": 754,
+    "multiplier": 24,
+    "correct_answer": 18096,
+    "presented_answer": 18095,
+    "is_presented_correct": false,
+    "prompt": "Is 754 \u00d7 24 = 18095? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 23,
+    "condition": "generation",
+    "multiplicand": 877,
+    "multiplier": 30,
+    "correct_answer": 26310,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 877 \u00d7 30? Reply with just the number."
+  },
+  {
+    "trial_id": 24,
+    "condition": "generation",
+    "multiplicand": 350,
+    "multiplier": 38,
+    "correct_answer": 13300,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 350 \u00d7 38? Reply with just the number."
+  },
+  {
+    "trial_id": 25,
+    "condition": "verification",
+    "multiplicand": 266,
+    "multiplier": 57,
+    "correct_answer": 15162,
+    "presented_answer": 15162,
+    "is_presented_correct": true,
+    "prompt": "Is 266 \u00d7 57 = 15162? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 26,
+    "condition": "generation",
+    "multiplicand": 189,
+    "multiplier": 85,
+    "correct_answer": 16065,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 189 \u00d7 85? Reply with just the number."
+  },
+  {
+    "trial_id": 27,
+    "condition": "generation",
+    "multiplicand": 718,
+    "multiplier": 43,
+    "correct_answer": 30874,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 718 \u00d7 43? Reply with just the number."
+  },
+  {
+    "trial_id": 28,
+    "condition": "verification",
+    "multiplicand": 877,
+    "multiplier": 30,
+    "correct_answer": 26310,
+    "presented_answer": 26309,
+    "is_presented_correct": false,
+    "prompt": "Is 877 \u00d7 30 = 26309? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 29,
+    "condition": "verification",
+    "multiplicand": 323,
+    "multiplier": 39,
+    "correct_answer": 12597,
+    "presented_answer": 12597,
+    "is_presented_correct": true,
+    "prompt": "Is 323 \u00d7 39 = 12597? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 30,
+    "condition": "verification",
+    "multiplicand": 127,
+    "multiplier": 81,
+    "correct_answer": 10287,
+    "presented_answer": 10287,
+    "is_presented_correct": true,
+    "prompt": "Is 127 \u00d7 81 = 10287? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 31,
+    "condition": "verification",
+    "multiplicand": 146,
+    "multiplier": 94,
+    "correct_answer": 13724,
+    "presented_answer": 13725,
+    "is_presented_correct": false,
+    "prompt": "Is 146 \u00d7 94 = 13725? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 32,
+    "condition": "generation",
+    "multiplicand": 489,
+    "multiplier": 22,
+    "correct_answer": 10758,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 489 \u00d7 22? Reply with just the number."
+  },
+  {
+    "trial_id": 33,
+    "condition": "verification",
+    "multiplicand": 181,
+    "multiplier": 39,
+    "correct_answer": 7059,
+    "presented_answer": 7058,
+    "is_presented_correct": false,
+    "prompt": "Is 181 \u00d7 39 = 7058? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 34,
+    "condition": "generation",
+    "multiplicand": 564,
+    "multiplier": 91,
+    "correct_answer": 51324,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 564 \u00d7 91? Reply with just the number."
+  },
+  {
+    "trial_id": 35,
+    "condition": "generation",
+    "multiplicand": 333,
+    "multiplier": 47,
+    "correct_answer": 15651,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 333 \u00d7 47? Reply with just the number."
+  },
+  {
+    "trial_id": 36,
+    "condition": "generation",
+    "multiplicand": 786,
+    "multiplier": 44,
+    "correct_answer": 34584,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 786 \u00d7 44? Reply with just the number."
+  },
+  {
+    "trial_id": 37,
+    "condition": "generation",
+    "multiplicand": 723,
+    "multiplier": 91,
+    "correct_answer": 65793,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 723 \u00d7 91? Reply with just the number."
+  },
+  {
+    "trial_id": 38,
+    "condition": "verification",
+    "multiplicand": 792,
+    "multiplier": 79,
+    "correct_answer": 62568,
+    "presented_answer": 62567,
+    "is_presented_correct": false,
+    "prompt": "Is 792 \u00d7 79 = 62567? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 39,
+    "condition": "generation",
+    "multiplicand": 259,
+    "multiplier": 37,
+    "correct_answer": 9583,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 259 \u00d7 37? Reply with just the number."
+  },
+  {
+    "trial_id": 40,
+    "condition": "verification",
+    "multiplicand": 564,
+    "multiplier": 91,
+    "correct_answer": 51324,
+    "presented_answer": 51323,
+    "is_presented_correct": false,
+    "prompt": "Is 564 \u00d7 91 = 51323? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 41,
+    "condition": "verification",
+    "multiplicand": 926,
+    "multiplier": 15,
+    "correct_answer": 13890,
+    "presented_answer": 13890,
+    "is_presented_correct": true,
+    "prompt": "Is 926 \u00d7 15 = 13890? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 42,
+    "condition": "generation",
+    "multiplicand": 847,
+    "multiplier": 68,
+    "correct_answer": 57596,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 847 \u00d7 68? Reply with just the number."
+  },
+  {
+    "trial_id": 43,
+    "condition": "verification",
+    "multiplicand": 489,
+    "multiplier": 22,
+    "correct_answer": 10758,
+    "presented_answer": 10758,
+    "is_presented_correct": true,
+    "prompt": "Is 489 \u00d7 22 = 10758? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 44,
+    "condition": "generation",
+    "multiplicand": 146,
+    "multiplier": 94,
+    "correct_answer": 13724,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 146 \u00d7 94? Reply with just the number."
+  },
+  {
+    "trial_id": 45,
+    "condition": "generation",
+    "multiplicand": 204,
+    "multiplier": 21,
+    "correct_answer": 4284,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 204 \u00d7 21? Reply with just the number."
+  },
+  {
+    "trial_id": 46,
+    "condition": "verification",
+    "multiplicand": 384,
+    "multiplier": 10,
+    "correct_answer": 3840,
+    "presented_answer": 3839,
+    "is_presented_correct": false,
+    "prompt": "Is 384 \u00d7 10 = 3839? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 47,
+    "condition": "generation",
+    "multiplicand": 467,
+    "multiplier": 54,
+    "correct_answer": 25218,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 467 \u00d7 54? Reply with just the number."
+  },
+  {
+    "trial_id": 48,
+    "condition": "generation",
+    "multiplicand": 733,
+    "multiplier": 56,
+    "correct_answer": 41048,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 733 \u00d7 56? Reply with just the number."
+  },
+  {
+    "trial_id": 49,
+    "condition": "verification",
+    "multiplicand": 786,
+    "multiplier": 44,
+    "correct_answer": 34584,
+    "presented_answer": 34585,
+    "is_presented_correct": false,
+    "prompt": "Is 786 \u00d7 44 = 34585? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 50,
+    "condition": "generation",
+    "multiplicand": 691,
+    "multiplier": 34,
+    "correct_answer": 23494,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 691 \u00d7 34? Reply with just the number."
+  },
+  {
+    "trial_id": 51,
+    "condition": "verification",
+    "multiplicand": 463,
+    "multiplier": 36,
+    "correct_answer": 16668,
+    "presented_answer": 16669,
+    "is_presented_correct": false,
+    "prompt": "Is 463 \u00d7 36 = 16669? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 52,
+    "condition": "verification",
+    "multiplicand": 763,
+    "multiplier": 19,
+    "correct_answer": 14497,
+    "presented_answer": 14498,
+    "is_presented_correct": false,
+    "prompt": "Is 763 \u00d7 19 = 14498? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 53,
+    "condition": "verification",
+    "multiplicand": 617,
+    "multiplier": 87,
+    "correct_answer": 53679,
+    "presented_answer": 53679,
+    "is_presented_correct": true,
+    "prompt": "Is 617 \u00d7 87 = 53679? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 54,
+    "condition": "verification",
+    "multiplicand": 818,
+    "multiplier": 97,
+    "correct_answer": 79346,
+    "presented_answer": 79346,
+    "is_presented_correct": true,
+    "prompt": "Is 818 \u00d7 97 = 79346? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 55,
+    "condition": "verification",
+    "multiplicand": 189,
+    "multiplier": 85,
+    "correct_answer": 16065,
+    "presented_answer": 16065,
+    "is_presented_correct": true,
+    "prompt": "Is 189 \u00d7 85 = 16065? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 56,
+    "condition": "generation",
+    "multiplicand": 949,
+    "multiplier": 90,
+    "correct_answer": 85410,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 949 \u00d7 90? Reply with just the number."
+  },
+  {
+    "trial_id": 57,
+    "condition": "generation",
+    "multiplicand": 529,
+    "multiplier": 38,
+    "correct_answer": 20102,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 529 \u00d7 38? Reply with just the number."
+  },
+  {
+    "trial_id": 58,
+    "condition": "generation",
+    "multiplicand": 846,
+    "multiplier": 41,
+    "correct_answer": 34686,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 846 \u00d7 41? Reply with just the number."
+  },
+  {
+    "trial_id": 59,
+    "condition": "generation",
+    "multiplicand": 987,
+    "multiplier": 22,
+    "correct_answer": 21714,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 987 \u00d7 22? Reply with just the number."
+  },
+  {
+    "trial_id": 60,
+    "condition": "generation",
+    "multiplicand": 814,
+    "multiplier": 64,
+    "correct_answer": 52096,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 814 \u00d7 64? Reply with just the number."
+  },
+  {
+    "trial_id": 61,
+    "condition": "generation",
+    "multiplicand": 754,
+    "multiplier": 24,
+    "correct_answer": 18096,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 754 \u00d7 24? Reply with just the number."
+  },
+  {
+    "trial_id": 62,
+    "condition": "generation",
+    "multiplicand": 489,
+    "multiplier": 45,
+    "correct_answer": 22005,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 489 \u00d7 45? Reply with just the number."
+  },
+  {
+    "trial_id": 63,
+    "condition": "generation",
+    "multiplicand": 487,
+    "multiplier": 20,
+    "correct_answer": 9740,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 487 \u00d7 20? Reply with just the number."
+  },
+  {
+    "trial_id": 64,
+    "condition": "generation",
+    "multiplicand": 384,
+    "multiplier": 10,
+    "correct_answer": 3840,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 384 \u00d7 10? Reply with just the number."
+  },
+  {
+    "trial_id": 65,
+    "condition": "generation",
+    "multiplicand": 821,
+    "multiplier": 18,
+    "correct_answer": 14778,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 821 \u00d7 18? Reply with just the number."
+  },
+  {
+    "trial_id": 66,
+    "condition": "verification",
+    "multiplicand": 954,
+    "multiplier": 56,
+    "correct_answer": 53424,
+    "presented_answer": 53425,
+    "is_presented_correct": false,
+    "prompt": "Is 954 \u00d7 56 = 53425? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 67,
+    "condition": "generation",
+    "multiplicand": 463,
+    "multiplier": 36,
+    "correct_answer": 16668,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 463 \u00d7 36? Reply with just the number."
+  },
+  {
+    "trial_id": 68,
+    "condition": "generation",
+    "multiplicand": 649,
+    "multiplier": 25,
+    "correct_answer": 16225,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 649 \u00d7 25? Reply with just the number."
+  },
+  {
+    "trial_id": 69,
+    "condition": "generation",
+    "multiplicand": 275,
+    "multiplier": 78,
+    "correct_answer": 21450,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 275 \u00d7 78? Reply with just the number."
+  },
+  {
+    "trial_id": 70,
+    "condition": "verification",
+    "multiplicand": 242,
+    "multiplier": 23,
+    "correct_answer": 5566,
+    "presented_answer": 5566,
+    "is_presented_correct": true,
+    "prompt": "Is 242 \u00d7 23 = 5566? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 71,
+    "condition": "verification",
+    "multiplicand": 818,
+    "multiplier": 79,
+    "correct_answer": 64622,
+    "presented_answer": 64622,
+    "is_presented_correct": true,
+    "prompt": "Is 818 \u00d7 79 = 64622? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 72,
+    "condition": "verification",
+    "multiplicand": 333,
+    "multiplier": 47,
+    "correct_answer": 15651,
+    "presented_answer": 15651,
+    "is_presented_correct": true,
+    "prompt": "Is 333 \u00d7 47 = 15651? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 73,
+    "condition": "generation",
+    "multiplicand": 267,
+    "multiplier": 69,
+    "correct_answer": 18423,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 267 \u00d7 69? Reply with just the number."
+  },
+  {
+    "trial_id": 74,
+    "condition": "verification",
+    "multiplicand": 448,
+    "multiplier": 45,
+    "correct_answer": 20160,
+    "presented_answer": 20160,
+    "is_presented_correct": true,
+    "prompt": "Is 448 \u00d7 45 = 20160? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 75,
+    "condition": "verification",
+    "multiplicand": 733,
+    "multiplier": 56,
+    "correct_answer": 41048,
+    "presented_answer": 41047,
+    "is_presented_correct": false,
+    "prompt": "Is 733 \u00d7 56 = 41047? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 76,
+    "condition": "generation",
+    "multiplicand": 532,
+    "multiplier": 14,
+    "correct_answer": 7448,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 532 \u00d7 14? Reply with just the number."
+  },
+  {
+    "trial_id": 77,
+    "condition": "verification",
+    "multiplicand": 125,
+    "multiplier": 45,
+    "correct_answer": 5625,
+    "presented_answer": 5625,
+    "is_presented_correct": true,
+    "prompt": "Is 125 \u00d7 45 = 5625? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 78,
+    "condition": "generation",
+    "multiplicand": 127,
+    "multiplier": 81,
+    "correct_answer": 10287,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 127 \u00d7 81? Reply with just the number."
+  },
+  {
+    "trial_id": 79,
+    "condition": "verification",
+    "multiplicand": 130,
+    "multiplier": 21,
+    "correct_answer": 2730,
+    "presented_answer": 2730,
+    "is_presented_correct": true,
+    "prompt": "Is 130 \u00d7 21 = 2730? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 80,
+    "condition": "verification",
+    "multiplicand": 267,
+    "multiplier": 69,
+    "correct_answer": 18423,
+    "presented_answer": 18422,
+    "is_presented_correct": false,
+    "prompt": "Is 267 \u00d7 69 = 18422? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 81,
+    "condition": "verification",
+    "multiplicand": 303,
+    "multiplier": 93,
+    "correct_answer": 28179,
+    "presented_answer": 28179,
+    "is_presented_correct": true,
+    "prompt": "Is 303 \u00d7 93 = 28179? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 82,
+    "condition": "generation",
+    "multiplicand": 181,
+    "multiplier": 39,
+    "correct_answer": 7059,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 181 \u00d7 39? Reply with just the number."
+  },
+  {
+    "trial_id": 83,
+    "condition": "generation",
+    "multiplicand": 448,
+    "multiplier": 45,
+    "correct_answer": 20160,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 448 \u00d7 45? Reply with just the number."
+  },
+  {
+    "trial_id": 84,
+    "condition": "verification",
+    "multiplicand": 489,
+    "multiplier": 45,
+    "correct_answer": 22005,
+    "presented_answer": 22005,
+    "is_presented_correct": true,
+    "prompt": "Is 489 \u00d7 45 = 22005? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 85,
+    "condition": "verification",
+    "multiplicand": 814,
+    "multiplier": 64,
+    "correct_answer": 52096,
+    "presented_answer": 52096,
+    "is_presented_correct": true,
+    "prompt": "Is 814 \u00d7 64 = 52096? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 86,
+    "condition": "verification",
+    "multiplicand": 204,
+    "multiplier": 21,
+    "correct_answer": 4284,
+    "presented_answer": 4283,
+    "is_presented_correct": false,
+    "prompt": "Is 204 \u00d7 21 = 4283? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 87,
+    "condition": "verification",
+    "multiplicand": 467,
+    "multiplier": 54,
+    "correct_answer": 25218,
+    "presented_answer": 25217,
+    "is_presented_correct": false,
+    "prompt": "Is 467 \u00d7 54 = 25217? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 88,
+    "condition": "generation",
+    "multiplicand": 818,
+    "multiplier": 97,
+    "correct_answer": 79346,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 818 \u00d7 97? Reply with just the number."
+  },
+  {
+    "trial_id": 89,
+    "condition": "verification",
+    "multiplicand": 691,
+    "multiplier": 34,
+    "correct_answer": 23494,
+    "presented_answer": 23494,
+    "is_presented_correct": true,
+    "prompt": "Is 691 \u00d7 34 = 23494? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 90,
+    "condition": "generation",
+    "multiplicand": 881,
+    "multiplier": 53,
+    "correct_answer": 46693,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 881 \u00d7 53? Reply with just the number."
+  },
+  {
+    "trial_id": 91,
+    "condition": "verification",
+    "multiplicand": 275,
+    "multiplier": 78,
+    "correct_answer": 21450,
+    "presented_answer": 21450,
+    "is_presented_correct": true,
+    "prompt": "Is 275 \u00d7 78 = 21450? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 92,
+    "condition": "verification",
+    "multiplicand": 821,
+    "multiplier": 18,
+    "correct_answer": 14778,
+    "presented_answer": 14779,
+    "is_presented_correct": false,
+    "prompt": "Is 821 \u00d7 18 = 14779? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 93,
+    "condition": "generation",
+    "multiplicand": 665,
+    "multiplier": 47,
+    "correct_answer": 31255,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 665 \u00d7 47? Reply with just the number."
+  },
+  {
+    "trial_id": 94,
+    "condition": "verification",
+    "multiplicand": 847,
+    "multiplier": 68,
+    "correct_answer": 57596,
+    "presented_answer": 57596,
+    "is_presented_correct": true,
+    "prompt": "Is 847 \u00d7 68 = 57596? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 95,
+    "condition": "verification",
+    "multiplicand": 529,
+    "multiplier": 38,
+    "correct_answer": 20102,
+    "presented_answer": 20103,
+    "is_presented_correct": false,
+    "prompt": "Is 529 \u00d7 38 = 20103? Reply with just 'Yes' or 'No'."
+  },
+  {
+    "trial_id": 96,
+    "condition": "generation",
+    "multiplicand": 926,
+    "multiplier": 15,
+    "correct_answer": 13890,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 926 \u00d7 15? Reply with just the number."
+  },
+  {
+    "trial_id": 97,
+    "condition": "generation",
+    "multiplicand": 303,
+    "multiplier": 93,
+    "correct_answer": 28179,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 303 \u00d7 93? Reply with just the number."
+  },
+  {
+    "trial_id": 98,
+    "condition": "generation",
+    "multiplicand": 617,
+    "multiplier": 87,
+    "correct_answer": 53679,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 617 \u00d7 87? Reply with just the number."
+  },
+  {
+    "trial_id": 99,
+    "condition": "generation",
+    "multiplicand": 954,
+    "multiplier": 56,
+    "correct_answer": 53424,
+    "presented_answer": null,
+    "is_presented_correct": null,
+    "prompt": "What is 954 \u00d7 56? Reply with just the number."
+  }
+]

@@ -1,0 +1,19 @@
+# Verification Deficit Replication
+# Python 3.12 compatible - December 2025
+
+# API client
+anthropic>=0.40.0
+
+# Configuration
+pyyaml>=6.0.2
+
+# Environment variables
+python-dotenv>=1.0.1
+
+# Scientific computing
+numpy>=2.1.0
+scipy>=1.14.0
+
+# Optional: for extended analysis
+# pandas>=2.2.0
+# matplotlib>=3.9.0

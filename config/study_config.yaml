@@ -1,0 +1,42 @@
+# Verification Deficit Replication Study Configuration
+# Based on: Hold-and-Check hypothesis from Abstraction-Intelligence framework
+
+study:
+  name: "verification-deficit-replication"
+  version: "1.0.0"
+  
+# Sample sizes per condition
+# Total API calls = n_per_condition * 2 (generation + verification)
+sample:
+  n_per_condition: 50
+  random_seed: 42
+
+# Stimulus parameters
+stimuli:
+  # 3-digit × 2-digit multiplication
+  multiplicand_range: [100, 999]  # 3-digit
+  multiplier_range: [10, 99]      # 2-digit
+  
+  # For verification condition: proportion with correct vs incorrect answers
+  verification_correct_proportion: 0.5
+  
+  # Error type for incorrect verification trials
+  # "off_by_one": ±1 from correct answer
+  error_type: "off_by_one"
+
+# Model configuration
+model:
+  provider: "anthropic"
+  name: "claude-sonnet-4-20250514"
+  max_tokens: 100
+  temperature: 0.0  # Deterministic for replication
+
+# Prompts (minimal, no scaffolding)
+prompts:
+  generation: "What is {a} × {b}? Reply with just the number."
+  verification: "Is {a} × {b} = {c}? Reply with just 'Yes' or 'No'."
+
+# Analysis parameters
+analysis:
+  alpha: 0.05
+  effect_size_threshold: 0.2  # Cohen's h for proportion comparison

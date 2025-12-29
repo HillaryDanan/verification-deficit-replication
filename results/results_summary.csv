@@ -1,0 +1,5 @@
+condition,n,correct,accuracy
+generation,50,50,1.0000
+verification,50,29,0.5800
+verification_correct_presented,25,4,0.1600
+verification_incorrect_presented,25,25,1.0000
